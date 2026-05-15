@@ -1,0 +1,1 @@
+SHOW GRANTS FOR 'Sales_Clerk'@'localhost';
